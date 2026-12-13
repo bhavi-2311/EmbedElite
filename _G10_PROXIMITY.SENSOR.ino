@@ -1,3 +1,5 @@
+//PROXIMITY SENSOR Embedded C Code
+
 // Define pins for the HC-SR04
 const int trigPin = 9;
 const int echoPin = 10;
